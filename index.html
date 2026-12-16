@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jay Studio Digital — Catálogo de papelaria criativa</title>
+  <meta name="description" content="Planners, cadernos, agendas e álbuns da Jay Studio Digital. PDF para imprimir em casa ou impresso por encomenda em Tefé-AM. Peça pelo WhatsApp.">
+  <meta name="theme-color" content="#7D3FB2">
+  <meta property="og:title" content="Jay Studio Digital — Catálogo">
+  <meta property="og:description" content="Planners, cadernos e álbuns em PDF para imprimir ou impressos por encomenda em Tefé-AM. Peça pelo WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/icone.png">
+  <link rel="icon" href="assets/icone.png">
+  <link rel="preload" href="assets/fontes/montserrat-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/estilo.css">
+  <script src="assets/catalogo.js" defer></script>
+</head>
+<body>
+  <a class="pular" href="#catalogo">Pular para o catálogo</a>
+
+  <header class="topo">
+    <div class="wrap">
+      <a class="marca" href="./" aria-label="Jay Studio Digital — início"><img src="assets/logo.png" alt="Jay Studio Digital" width="341" height="155"></a>
+      <nav aria-label="Principal">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#como-comprar" class="so-largo">Como comprar</a>
+        <a class="btn pequeno" data-whats-geral href="#" target="_blank" rel="noopener">WhatsApp</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="heroi">
+      <div class="wrap">
+        <div class="heroi-texto">
+          <span class="selo">Papelaria criativa · feita em Tefé-AM</span>
+          <h1>Planners, cadernos e álbuns que dão vontade de usar.</h1>
+          <p class="lead">Escolha no catálogo, toque em <strong>Pedir pelo WhatsApp</strong> e a mensagem já vai pronta. Pague no Pix e receba o PDF no seu WhatsApp — ou encomende impresso em Tefé.</p>
+          <div class="acoes">
+            <a class="btn" href="#catalogo">Ver o catálogo</a>
+            <a class="btn sec" data-whats-geral href="#" target="_blank" rel="noopener">Falar no WhatsApp</a>
+          </div>
+          <ul class="garantias">
+            <li>PDF a partir de <strong data-preco-minimo>R$ 10</strong></li>
+            <li>Pagamento no Pix</li>
+            <li>Atendimento pelo WhatsApp</li>
+          </ul>
+        </div>
+        <div class="heroi-arte" aria-hidden="true">
+          <img class="folha f1" src="previas/JSD-001-1.webp" alt="" width="836" height="614">
+          <img class="folha f2" src="previas/JSD-091-1.webp" alt="" width="836" height="614">
+          <img class="folha f3" src="previas/JSD-012-1.webp" alt="" width="836" height="614">
+        </div>
+      </div>
+    </section>
+
+    <section id="como-comprar" class="secao passos-secao">
+      <div class="wrap">
+        <h2>Como comprar</h2>
+        <ol class="passos">
+          <li><b>1</b><h3>Escolha</h3><p>Veja as páginas por dentro e escolha a versão: <strong>PDF</strong> para imprimir ou <strong>impresso</strong> por encomenda.</p></li>
+          <li><b>2</b><h3>Peça pelo WhatsApp</h3><p>O botão abre o WhatsApp com o produto, a versão e o valor já escritos. É só enviar.</p></li>
+          <li><b>3</b><h3>Pague no Pix</h3><p>Você recebe a chave Pix na conversa. Depois do pagamento, o PDF chega no seu WhatsApp. Impresso: combinamos produção e entrega em Tefé.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="catalogo" class="secao">
+      <div class="wrap">
+        <div class="cabecalho-catalogo">
+          <h2>Catálogo</h2>
+          <label class="busca">
+            <span class="sr">Buscar no catálogo</span>
+            <input id="busca" type="search" placeholder="Buscar: planner, finanças, álbum…" autocomplete="off">
+          </label>
+        </div>
+        <nav class="chips" id="colecoes" aria-label="Coleções"></nav>
+        <p class="contagem" id="contagem" aria-live="polite"></p>
+        <div class="grade" id="grade"></div>
+        <div class="vazio" id="vazio" hidden>
+          <p>Nada encontrado. Tente outra palavra ou <a data-whats-geral href="#" target="_blank" rel="noopener">pergunte no WhatsApp</a>.</p>
+        </div>
+        <p class="erro-carga" id="erro-carga" hidden>Não foi possível carregar o catálogo agora. Atualize a página ou <a data-whats-geral href="#" target="_blank" rel="noopener">fale no WhatsApp</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="wrap">
+      <div>
+        <h3>Jay Studio Digital</h3>
+        <p>Criatividade e tecnologia em cada detalhe. Papelaria criativa feita em <span data-cidade>Tefé-AM</span>.</p>
+      </div>
+      <div>
+        <h3>Atendimento</h3>
+        <p><a data-whats-geral href="#" target="_blank" rel="noopener">WhatsApp <span data-whats-exibicao>(97) 98115-6223</span></a><br>
+        <a data-instagram href="#" target="_blank" rel="noopener">Instagram <span data-instagram-exibicao>@jay_studiodigital</span></a></p>
+      </div>
+      <div>
+        <h3>Importante</h3>
+        <p data-aviso-pdf></p>
+        <p data-aviso-impresso></p>
+      </div>
+    </div>
+    <p class="fim wrap">© <span data-ano>2026</span> Jay Studio Digital. As imagens dos produtos são prévias das páginas internas.</p>
+  </footer>
+
+  <div class="barra-lista" id="barra-lista" hidden>
+    <button type="button" id="abrir-lista"><span>Minha lista</span> <b id="lista-qtd">0</b> <span id="lista-total"></span></button>
+  </div>
+
+  <dialog id="dlg-produto" aria-labelledby="dlg-titulo">
+    <button class="fechar" type="button" data-fechar aria-label="Fechar">×</button>
+    <div class="produto" id="produto"></div>
+  </dialog>
+
+  <dialog id="dlg-lista" aria-labelledby="lista-titulo">
+    <button class="fechar" type="button" data-fechar aria-label="Fechar">×</button>
+    <div class="lista">
+      <h2 id="lista-titulo">Minha lista</h2>
+      <ul id="lista-itens"></ul>
+      <p class="lista-total">Total: <strong id="lista-total-dlg"></strong></p>
+      <p class="dica">Vai levar vários? Pergunte no WhatsApp pelo preço de kit.</p>
+      <a class="btn largo whats" id="lista-enviar" href="#" target="_blank" rel="noopener">Enviar pedido no WhatsApp</a>
+      <button class="btn sec largo" type="button" id="lista-limpar">Limpar lista</button>
+    </div>
+  </dialog>
+</body>
+</html>
