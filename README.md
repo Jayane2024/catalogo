@@ -20,6 +20,7 @@ Site-catálogo gratuito da Jay Studio Digital (Tefé-AM), publicado pelo GitHub 
 |---|---|---|
 | `codigo` | Código único do produto | `JSD-106` |
 | `mostrar` | `sim` aparece no site; `não` esconde | `sim` |
+| `disponivel` | `sim` pode ser pedido; `não` aparece com o selo **Indisponível no momento** e um botão "Avise-me" | `sim` |
 | `destaque` | `sim` coloca no começo do catálogo | `não` |
 | `nome` | Nome do produto | `Planner da Gestante` |
 | `colecao` | Coleção (vira um filtro no site) | `Organização pessoal` |
@@ -33,10 +34,22 @@ Site-catálogo gratuito da Jay Studio Digital (Tefé-AM), publicado pelo GitHub 
 | `preco_impresso` | Preço do impresso (vazio = não vende impresso) | `16,90` |
 | `sufixo_preco` | Complemento do preço, se houver | `cada caderninho` |
 | `observacao_impresso` | Aviso que aparece e vai na mensagem do impresso | `Envie as fotos pelo WhatsApp.` |
-| `foto` | Nome do arquivo em `imagens/` (vários: separe com barra vertical) | `JSD-106.jpg` |
+| `foto` | Capa ou foto em `imagens/` (vários: separe com barra vertical) | `JSD-106-capa.webp` |
+| `arte_pdf` | Arte de divulgação da versão PDF, em `imagens/` | `JSD-106-pdf.webp` |
+| `arte_impresso` | Arte de divulgação da versão impressa, em `imagens/` | `JSD-106-impresso.webp` |
 | `previas` | Imagens de prévia em `previas/` (opcional) | `JSD-106-1.webp` |
 
-As imagens aparecem nesta ordem: primeiro as de `foto`, depois as de `previas`. A primeira vira a imagem do cartão.
+As imagens aparecem nesta ordem: `foto`, `arte_pdf`, `arte_impresso` e `previas`. A primeira vira a imagem do cartão. Quando a cliente escolhe a versão (PDF ou impresso), o site mostra a arte daquela versão.
+
+## Produto pronto × indisponível
+
+- Ficou pronto? Mude `disponivel` para `sim`. O botão "Pedir" volta a aparecer e o produto sobe para o começo do catálogo.
+- Ainda não está pronto? Deixe `disponivel` = `não`: o produto aparece com o selo "Indisponível no momento" e a cliente pode pedir para ser avisada pelo WhatsApp.
+- Não quer mostrar de jeito nenhum? `mostrar` = `não`.
+
+## Proteção das imagens
+
+As capas e páginas internas publicadas aqui são versões pequenas (cerca de 1000 px de largura) com a palavra **AMOSTRA**. Os PDFs nunca ficam neste repositório. Se for publicar uma capa nova, envie uma versão pequena e marcada, não o arquivo de impressão.
 
 ## Como adicionar um produto novo (sem programar)
 
